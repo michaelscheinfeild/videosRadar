@@ -1,0 +1,3 @@
+Echo            Mixer              IF amp           Phase detector       Canceller
+Ft ± Fd  ──►  × STALO (FL)  ──►  Fif ± Fd  ──►  × COHO (Fif)  ──►  ± Fd  ──►  2|sin(πFdT)|
+ (RF)         (down-convert)      (amplify)        (compare phase)   (baseband)

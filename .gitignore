@@ -5,6 +5,7 @@ nexrad.mov
 16_dual_pol/static/output.webm
 nexrad/
 *.gif
+!MTI/figuresGenereted/12_target_motion.gif
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
